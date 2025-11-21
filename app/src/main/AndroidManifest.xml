@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="Pharmacy CRUD"
+        android:icon="@drawable/ic_add_24"
+        android:roundIcon="@drawable/ic_add_24"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+        <activity android:name=".ui.AddEditMedicineActivity" />
+
+        <activity android:name=".ui.PharmacyDetailActivity" />
+
+        <activity android:name=".ui.AddEditPharmacyActivity" />
+
+        <!-- Activité principale (écran de liste) -->
+        <activity
+            android:name=".ui.PharmacyListActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

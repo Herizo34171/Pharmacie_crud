@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_medicine">Ajouter un médicament</string>
+    <string name="add_pharmacy">Ajouter une pharmacie</string>
+    <string name="app_name">Pharmacy CRUD</string>
+    <string name="cancel">Annuler</string>
+    <string name="confirm_delete">Confirmer la suppression ?</string>
+    <string name="delete">Supprimer</string>
+    <string name="edit_medicine">Modifier le médicament</string>
+    <string name="edit_pharmacy">Modifier la pharmacie</string>
+    <string name="ok">OK</string>
+    <string name="save">Enregistrer</string>
+</resources>

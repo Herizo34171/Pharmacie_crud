@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.example.pharmacyapp-debug-35:/layout_item_pharmacy.xml.flat",
+        "source": "com.example.pharmacyapp-main-37:/layout/item_pharmacy.xml"
+    },
+    {
+        "merged": "com.example.pharmacyapp-debug-35:/layout_activity_add_edit_pharmacy.xml.flat",
+        "source": "com.example.pharmacyapp-main-37:/layout/activity_add_edit_pharmacy.xml"
+    },
+    {
+        "merged": "com.example.pharmacyapp-debug-35:/drawable_ic_delete_24.xml.flat",
+        "source": "com.example.pharmacyapp-main-37:/drawable/ic_delete_24.xml"
+    },
+    {
+        "merged": "com.example.pharmacyapp-debug-35:/drawable_ic_edit_24.xml.flat",
+        "source": "com.example.pharmacyapp-main-37:/drawable/ic_edit_24.xml"
+    },
+    {
+        "merged": "com.example.pharmacyapp-debug-35:/layout_activity_pharmacy_detail.xml.flat",
+        "source": "com.example.pharmacyapp-main-37:/layout/activity_pharmacy_detail.xml"
+    },
+    {
+        "merged": "com.example.pharmacyapp-debug-35:/drawable_ic_add_24.xml.flat",
+        "source": "com.example.pharmacyapp-main-37:/drawable/ic_add_24.xml"
+    },
+    {
+        "merged": "com.example.pharmacyapp-debug-35:/layout_item_medicine.xml.flat",
+        "source": "com.example.pharmacyapp-main-37:/layout/item_medicine.xml"
+    },
+    {
+        "merged": "com.example.pharmacyapp-debug-35:/layout_activity_add_edit_medicine.xml.flat",
+        "source": "com.example.pharmacyapp-main-37:/layout/activity_add_edit_medicine.xml"
+    },
+    {
+        "merged": "com.example.pharmacyapp-debug-35:/layout_activity_pharmacy_list.xml.flat",
+        "source": "com.example.pharmacyapp-main-37:/layout/activity_pharmacy_list.xml"
+    },
+    {
+        "merged": "com.example.pharmacyapp-debug-35:/drawable_ic_chevron_right_24.xml.flat",
+        "source": "com.example.pharmacyapp-main-37:/drawable/ic_chevron_right_24.xml"
+    }
+]
